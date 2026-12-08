@@ -60,3 +60,11 @@ Outside research, I play badminton and enjoy urban speed skating — with 250+ m
 <p><strong>Rapid-Fire Talk &amp; Poster</strong> — <em>Likelihood-Based Methods for Partially Observed Networks</em>, Royal Statistical Society Annual Conference, Edinburgh, UK. September 2025.</p>
 
 </div>
+
+<div id="academic-service" style="margin-top: 2.5rem;">
+
+<h2 style="color: var(--global-text-color);">Academic Service</h2>
+
+<p><strong>Postgraduate Research (PGR) Student Representative</strong> — School of Computing and Mathematical Sciences, Birkbeck, University of London. November 2026 – Present.</p>
+
+</div>
