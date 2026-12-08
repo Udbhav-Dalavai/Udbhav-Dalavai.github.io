@@ -65,6 +65,6 @@ Outside research, I play badminton and enjoy urban speed skating — with 250+ m
 
 <h2 style="color: var(--global-text-color);">Academic Service</h2>
 
-<p><strong>Postgraduate Research (PGR) Student Representative</strong> — School of Computing and Mathematical Sciences, Birkbeck, University of London. November 2026 – Present.</p>
+<p><strong>Postgraduate Research (PGR) Student Representative</strong> — School of Computing and Mathematical Sciences, Birkbeck, University of London. 2026 – Present.</p>
 
 </div>
